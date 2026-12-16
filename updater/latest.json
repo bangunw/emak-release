@@ -1,11 +1,11 @@
 {
-  "version": "0.8.8",
-  "notes": "e-Mak 0.8.8 untuk Windows.",
-  "pub_date": "2026-12-16T07:35:31Z",
-  "platforms": {
-    "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUS3FtUGNpZ3IrbDgrZXdIS2lnaTB1SzlFeVBpaFhidWlPMFFTajB1MEI1dHFHK3BNYTlaZ1oyU3VzTXYrTU91NHJIYmpBU2ljZ3Q3ZlJZd2dndE9JY3BGOEZkeUtiWkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDA2NTI5CWZpbGU6ZS1NYWtfMC44LjhfeDY0LXNldHVwLmV4ZQpPeEEwcVhvTlkwN0tNa0hTNHo2c1huTGQzQTd1c0cxSUM4ZGdFelZ0VWlROG1FVkdvVHQxM0pKN0hxaUtCUUlacnQrdmhKQnlBV0FieExnMHN0Y2JCUT09Cg==",
-      "url": "https://github.com/bangunw/emak-release/releases/download/v0.8.8/e-Mak_0.8.8_x64-setup.exe"
-    }
-  }
+    "platforms":  {
+                      "windows-x86_64":  {
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUS3FtUGNpZ3IrbDU4WDJGRW5aSDV3UHdGZ0oyUTFFbzFuV3B1QmI0TEowek1xMWYya0Z5UkhOS3htaDMwM0V4bzVoMks3MkNQTU9RaHZya1FSOVh0d3cxMHprSEl0WndFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDIyNjg0CWZpbGU6ZS1NYWtfMC44LjlfeDY0LXNldHVwLmV4ZQpqQURjRDNBbmdoNnBCbjNhU0txckx4c2trcndKZTNCemJDaVBnU2l4NXBqRkRZOXI0TE1zSVpWa0xBS2JRQnkrdVlyeFBXa015WmtXQnNra3pPU0hBdz09Cg==",
+                                             "url":  "https://github.com/bangunw/emak-release/releases/download/v0.8.9/e-Mak_0.8.9_x64-setup.exe"
+                                         }
+                  },
+    "pub_date":  "2026-12-16T12:07:27Z",
+    "version":  "0.8.9",
+    "notes":  "e-Mak 0.8.9 untuk Windows."
 }
