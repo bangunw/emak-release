@@ -14,11 +14,7 @@ Pada halaman itu, unduh berkas yang namanya berakhiran `_x64-setup.exe`, misalny
 
 Jangan unduh berkas `.msi`. Yang dipakai adalah setup `.exe`.
 
-## Dibanding Hermes dan OpenClaw
-
-e-Mak, Hermes, dan OpenClaw tidak saling menggantikan. e-Mak untuk meja persuratan. Hermes dan OpenClaw untuk asisten umum.
-
-OpenClaw di tabel ini adalah asisten yang sering disebut opencrawl. OpenCawl dengan huruf a adalah skill telepon untuk OpenClaw, dan tidak mengerjakan surat.
+## Perbandingan Agent
 
 | Kebutuhan | e-Mak | Hermes | OpenClaw |
 | --- | --- | --- | --- |
@@ -28,4 +24,3 @@ OpenClaw di tabel ini adalah asisten yang sering disebut opencrawl. OpenCawl den
 | Surat gagal tidak hilang dan tidak bercampur | Folder Gagal dan rekap satu baris per surat | Tergantung aturan yang ditulis sendiri | Tergantung aturan yang ditulis sendiri |
 | Apa yang boleh dijalankan di komputer | Tool Google yang dibatasi | Shell di mesin, dengan persetujuan | Shell di mesin, sandbox mati secara bawaan |
 
-Untuk meja persuratan, e-Mak sudah memuat jadwal, filter pengirim, folder Drive, folder Gagal, dan rekap. Hermes lebih pas bila agen harus menyusun prosedur baru dari tugas yang berulang. OpenClaw lebih pas bila staf memberi perintah dari chat, bukan dari aplikasi desktop.
