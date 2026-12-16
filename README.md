@@ -8,11 +8,12 @@ e-Mak dibuat dari Jan untuk keperluan kampus. Ini bukan produk resmi Jan dan tid
 
 ## Unduh
 
-[![Unduh rilis terbaru](https://img.shields.io/badge/Unduh%20rilis%20terbaru-0284c7?style=for-the-badge)](https://github.com/bangunw/emak-release/releases/latest)
 
-Pada halaman itu, unduh berkas yang namanya berakhiran `_x64-setup.exe`, misalnya `e-Mak_0.8.8_x64-setup.exe`, lalu jalankan untuk memasang atau memperbarui e-Mak.
+unduh berkas yang namanya berakhiran `_x64-setup.exe`, misalnya `e-Mak_0.8.8_x64-setup.exe`, lalu jalankan untuk memasang atau memperbarui e-Mak.
 
-Jangan unduh berkas `.msi`. Yang dipakai adalah setup `.exe`.
+[![Unduh rilis terbaru disini ](https://img.shields.io/badge/Unduh%20rilis%20terbaru-0284c7?style=for-the-badge)](https://github.com/bangunw/emak-release/releases/latest)
+
+
 
 ## Perbandingan Agent
 
