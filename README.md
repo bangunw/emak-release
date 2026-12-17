@@ -16,14 +16,25 @@ Unduh berkas yang namanya berakhiran `_x64-setup.exe`, misalnya `e-Mak_0.8.13_x6
 
 ### Ubuntu desktop
 
-Unduh berkas yang namanya berakhiran `_amd64.deb`, misalnya `e-Mak_0.8.13_amd64.deb`. Di folder unduhan:
+Unduh berkas yang namanya berakhiran `_amd64.AppImage`, misalnya `e-Mak_0.8.13_amd64.AppImage`. AppImage membawa pustaka aplikasinya sendiri, jadi tidak perlu memasang paket e-Mak. Pasang dulu satu paket tambahan, yaitu FUSE 2:
 
 ```bash
-sudo dpkg -i e-Mak_0.8.13_amd64.deb
-sudo apt-get -f install
+sudo apt install libfuse2t64   # Ubuntu 24.04
+sudo apt install libfuse2      # Ubuntu 22.04
 ```
 
-Perintah kedua memasang pustaka yang belum ada, seperti WebKit. Setelah itu e-Mak muncul di menu aplikasi. Ini aplikasi desktop berjendela, sama seperti di Windows. Pembaruan dari dalam aplikasi memakai berkas AppImage pada rilis yang sama.
+Lalu di folder unduhan:
+
+```bash
+chmod +x e-Mak_0.8.13_amd64.AppImage
+./e-Mak_0.8.13_amd64.AppImage
+```
+
+Tanpa FUSE, AppImage tetap bisa dijalankan dengan `./e-Mak_0.8.13_amd64.AppImage --appimage-extract-and-run`.
+
+Untuk model lokal di GPU, sistem perlu driver Vulkan: `sudo apt install mesa-vulkan-drivers` untuk Intel dan AMD, atau driver NVIDIA. Model lewat API tidak membutuhkannya.
+
+Ini aplikasi desktop berjendela, sama seperti di Windows, jadi butuh layar grafis. Pembaruan berikutnya datang dari dalam aplikasi.
 
 
 
