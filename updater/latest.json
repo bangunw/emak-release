@@ -1,11 +1,11 @@
 {
-  "version": "0.8.11",
-  "notes": "e-Mak 0.8.11 untuk Windows.\n\nAgen pengirim mengirim tautan PDF surat yang siap kirim, lalu memindahkannya ke arsip. Agen sortir membalas surat yang datanya lengkap dan membaca balasan kekurangan pada utas yang sama. Jendela bisa dikunci; lupa kata sandi mengirim nama dan kata sandi ke email Google yang terhubung.",
-  "pub_date": "2026-12-17T00:30:10Z",
-  "platforms": {
-    "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUS3FtUGNpZ3IrbHk1cXJXczdvWHRlNlhBWXAwL1JoV0RHa2NqN2lXenJNR2hkSC9hVHRkVE9BYWQzUGk2bUJrdVpnRGZXWDZkQm9qcGRHL21KdjV3aUJTQW1xUHRwWlFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDY3MjQ4CWZpbGU6ZS1NYWtfMC44LjExX3g2NC1zZXR1cC5leGUKMUEwbzV3WWo1b1RKSWw5MnNZMTZDMGoyNlYyZmVSdWt2YjNadm5iVW9IbG1ONmk2NXJ0WElINHM5QW9kSFlSMEgvYm1pQ290UHM1VDVOWW5WSFRRQVE9PQo=",
-      "url": "https://github.com/bangunw/emak-release/releases/download/v0.8.11/e-Mak_0.8.11_x64-setup.exe"
-    }
-  }
+    "version":  "0.8.12",
+    "notes":  "e-Mak 0.8.12 untuk Windows.\r\n\r\nTema bawaan adalah Dark glass, dan kaca login menutupi seluruh jendela. Virtual Office memakai foto ruangan, dan keterangan agen bisa ditutup. Bilah kiri menampilkan status Google Workspace. Menu Rekap Surat tidak muncul bila pelaporan memakai URL API.",
+    "pub_date":  "2026-12-17T01:34:09Z",
+    "platforms":  {
+                      "windows-x86_64":  {
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUS3FtUGNpZ3IrbC9EeXRFelFqQjBONEhQcDR6bmtIdkVHdk9WMDl1aGFwOTVrYzY5MEgydm1IOWVCZGR5YzVUMkF0S3RVd2psakVmbUkxVFc2MWFBbG5DQlNoT3J6TFFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDcxMDk4CWZpbGU6ZS1NYWtfMC44LjEyX3g2NC1zZXR1cC5leGUKNGl4eEdCSVU3SXF3R0tkN0x1SDFZajZIL2o1MytUZHFBanRPOE4yaGhsWDkzMU9UQVd0WjkrNFd6Q2NnSlkxU05rQVdZeFp5U1MxQXdnS2lKSXlFQUE9PQo=",
+                                             "url":  "https://github.com/bangunw/emak-release/releases/download/v0.8.12/e-Mak_0.8.12_x64-setup.exe"
+                                         }
+                  }
 }
