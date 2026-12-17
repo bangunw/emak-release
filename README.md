@@ -8,10 +8,22 @@ e-Mak dibuat dari Jan untuk keperluan kampus. Ini bukan produk resmi Jan dan tid
 
 ## Unduh
 
-
-unduh berkas yang namanya berakhiran `_x64-setup.exe`, misalnya `e-Mak_0.8.8_x64-setup.exe`, lalu jalankan untuk memasang atau memperbarui e-Mak.
-
 [![Unduh rilis terbaru disini ](https://img.shields.io/badge/Unduh%20rilis%20terbaru-0284c7?style=for-the-badge)](https://github.com/bangunw/emak-release/releases/latest)
+
+### Windows
+
+Unduh berkas yang namanya berakhiran `_x64-setup.exe`, misalnya `e-Mak_0.8.13_x64-setup.exe`, lalu jalankan untuk memasang atau memperbarui e-Mak.
+
+### Ubuntu desktop
+
+Unduh berkas yang namanya berakhiran `_amd64.deb`, misalnya `e-Mak_0.8.13_amd64.deb`. Di folder unduhan:
+
+```bash
+sudo dpkg -i e-Mak_0.8.13_amd64.deb
+sudo apt-get -f install
+```
+
+Perintah kedua memasang pustaka yang belum ada, seperti WebKit. Setelah itu e-Mak muncul di menu aplikasi. Ini aplikasi desktop berjendela, sama seperti di Windows. Pembaruan dari dalam aplikasi memakai berkas AppImage pada rilis yang sama.
 
 
 
