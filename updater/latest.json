@@ -1,11 +1,15 @@
 {
     "version":  "0.8.13",
-    "notes":  "e-Mak 0.8.13 untuk Windows.\n\nTema glass lebih tembus pandang. Pelaporan memakai URL dasar: surat dikirim ke /rekap beserta id agen yang memproses. Agen baru dan tombol Laporkan agen mengirim ke /agent.",
+    "notes":  "e-Mak 0.8.13 untuk Windows dan Ubuntu.\n\nTema glass lebih tembus pandang. Pelaporan memakai URL dasar: surat dikirim ke /rekap beserta id agen yang memproses. Agen baru dan tombol Laporkan agen mengirim ke /agent.\n\nUbuntu: pasang berkas .deb. Pembaruan di dalam aplikasi memakai AppImage.",
     "pub_date":  "2026-12-17T05:57:49Z",
     "platforms":  {
                       "windows-x86_64":  {
                                              "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUS3FtUGNpZ3IrbHhEWmlzUjVxVVVpSDVDdVMzZU5XMzNOVkxLWGM3QkRpRk5aS01PTEpPd1VIeVpLZHZvY3ZjZGliMjRadWlIcmRXM2k3UjlGK0tHM3BHRmprUmpvcGdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDg2MzkzCWZpbGU6ZS1NYWtfMC44LjEzX3g2NC1zZXR1cC5leGUKd09nbUZLZ1NEbHJWcVh0ckZoZ09EME42dUYrWmt3bXRBRHR0MWgwRjJWV2NBRWs0ZjBkaUthS25pbisyaGhzTzFwbU9hYWhuZkFYeDRSYzE2cHlwRFE9PQo=",
                                              "url":  "https://github.com/bangunw/emak-release/releases/download/v0.8.13/e-Mak_0.8.13_x64-setup.exe"
-                                         }
+                                         },
+                      "linux-x86_64":  {
+                                           "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUS3FtUGNpZ3IrbDE5Y1AzL3hnS3NJUU5QRDdHUVIvK2hVY2lIWENkc0g2MDM2M1U1ZksrZURGdVBYTGNROXZuTmZvQ3NHM3UxVnM0TEZOejF6VGRCSU51N1ZCcFRoOGdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDkyNDUwCWZpbGU6ZS1NYWtfMC44LjEzX2FtZDY0LkFwcEltYWdlCmc4ZHZsRi9iNGh2UWMrSGh3VkRkdVltTWQ1L2E4dWpqZjl6NlB0ZnFXTUZEQlNvWStFRmFTZTlZZXJlZU8yaVBaT0lKeHZMRGtreHppL2NoOG9JZUJRPT0K",
+                                           "url":  "https://github.com/bangunw/emak-release/releases/download/v0.8.13/e-Mak_0.8.13_amd64.AppImage"
+                                       }
                   }
 }
