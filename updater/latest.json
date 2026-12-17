@@ -1,11 +1,11 @@
 {
-    "version":  "0.8.12",
-    "notes":  "e-Mak 0.8.12 untuk Windows.\r\n\r\nTema bawaan adalah Dark glass, dan kaca login menutupi seluruh jendela. Virtual Office memakai foto ruangan, dan keterangan agen bisa ditutup. Bilah kiri menampilkan status Google Workspace. Menu Rekap Surat tidak muncul bila pelaporan memakai URL API.",
-    "pub_date":  "2026-12-17T01:34:09Z",
+    "version":  "0.8.13",
+    "notes":  "e-Mak 0.8.13 untuk Windows.\n\nTema glass lebih tembus pandang. Pelaporan memakai URL dasar: surat dikirim ke /rekap beserta id agen yang memproses. Agen baru dan tombol Laporkan agen mengirim ke /agent.",
+    "pub_date":  "2026-12-17T05:57:49Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUS3FtUGNpZ3IrbC9EeXRFelFqQjBONEhQcDR6bmtIdkVHdk9WMDl1aGFwOTVrYzY5MEgydm1IOWVCZGR5YzVUMkF0S3RVd2psakVmbUkxVFc2MWFBbG5DQlNoT3J6TFFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDcxMDk4CWZpbGU6ZS1NYWtfMC44LjEyX3g2NC1zZXR1cC5leGUKNGl4eEdCSVU3SXF3R0tkN0x1SDFZajZIL2o1MytUZHFBanRPOE4yaGhsWDkzMU9UQVd0WjkrNFd6Q2NnSlkxU05rQVdZeFp5U1MxQXdnS2lKSXlFQUE9PQo=",
-                                             "url":  "https://github.com/bangunw/emak-release/releases/download/v0.8.12/e-Mak_0.8.12_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUS3FtUGNpZ3IrbHhEWmlzUjVxVVVpSDVDdVMzZU5XMzNOVkxLWGM3QkRpRk5aS01PTEpPd1VIeVpLZHZvY3ZjZGliMjRadWlIcmRXM2k3UjlGK0tHM3BHRmprUmpvcGdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDg2MzkzCWZpbGU6ZS1NYWtfMC44LjEzX3g2NC1zZXR1cC5leGUKd09nbUZLZ1NEbHJWcVh0ckZoZ09EME42dUYrWmt3bXRBRHR0MWgwRjJWV2NBRWs0ZjBkaUthS25pbisyaGhzTzFwbU9hYWhuZkFYeDRSYzE2cHlwRFE9PQo=",
+                                             "url":  "https://github.com/bangunw/emak-release/releases/download/v0.8.13/e-Mak_0.8.13_x64-setup.exe"
                                          }
                   }
 }
